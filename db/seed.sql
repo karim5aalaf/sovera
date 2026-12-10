@@ -1,0 +1,13 @@
+-- Sample products so the store isn't empty. Edit or delete them from the admin page.
+DELETE FROM products WHERE id <= 8;
+INSERT INTO products (id,name_en,name_ar,desc_en,desc_ar,category,price,colours,tag,shape,sort) VALUES
+(1,'Satin Wrap Dress','فستان ساتان ملفوف','Cut on the bias from heavy satin, with a deep wrap neckline and a self-tie waist. It moves when you do and holds when you stop.','مقصوص بالورب من ساتان ثقيل، بياقة ملفوفة عميقة وحزام مدمج. يتحرك معكِ ويثبت حين تتوقفين.','dresses',6450,'["burgundy","black","red"]','new','wrap',1),
+(2,'Sovereign Pinstripe Blazer','بليزر سوفيرا المقلّم','Sharp, padded shoulders and a single gold-tone button. Our signature pinstripe, tailored to close at the waist.','أكتاف حادة مبطنة وزر واحد بلون ذهبي. قماشنا المقلّم المميز، مفصّل ليُغلق عند الخصر.','tailoring',7900,'["black","burgundy"]','new','blazer',2),
+(3,'Wide Pinstripe Trousers','بنطلون واسع مقلّم','High-waisted and full-length, with pressed front pleats. Made to be worn with the Sovereign Blazer, or with anything.','بخصر عالٍ وطول كامل مع ثنيات أمامية مكوية. مصمم ليُلبس مع بليزر سوفيرا، أو مع أي شيء.','tailoring',4200,'["black","burgundy"]','','trousers',3),
+(4,'Bordeaux Slip Gown','فستان سهرة بوردو','A floor-length slip in liquid satin with a low back and fine straps. Only 40 pieces in this colour.','فستان طويل من الساتان اللامع بظهر مكشوف وحمّالات رفيعة. ٤٠ قطعة فقط بهذا اللون.','evening',8900,'["burgundy","red"]','limited','gown',4),
+(5,'Silk Bow Blouse','بلوزة حرير بفيونكة','Soft silk with a long neck tie you can knot, drape or leave loose. Wear it under tailoring or alone.','حرير ناعم بشريط طويل عند الرقبة تعقدينه أو تتركينه منسدلاً. تحت البليزر أو وحدها.','tops',3600,'["ivory","burgundy","black"]','','blouse',5),
+(6,'Velvet Column Dress','فستان مخمل طويل','A long, straight column of deep velvet with a high neck and long sleeves. Quiet, and impossible to ignore.','فستان مستقيم طويل من المخمل العميق بياقة عالية وأكمام طويلة. هادئ، ولا يمكن تجاهله.','evening',7200,'["black","burgundy"]','','column',6),
+(7,'Satin Opera Gloves','قفازات أوبرا ساتان','Elbow-length gloves in stretch satin. The finishing touch for every evening look.','قفازات ساتان مطاطي حتى الكوع. اللمسة الأخيرة لكل إطلالة سهرة.','accessories',1450,'["burgundy","black","red"]','','gloves',7),
+(8,'Corset Waist Belt','حزام خصر كورسيه','A structured patent belt with gold-tone eyelets. Shapes a blazer, a shirt or a dress.','حزام لامع مُهيكل بحلقات ذهبية اللون. يحدد الخصر فوق البليزر أو القميص أو الفستان.','accessories',1900,'["burgundy","black"]','','belt',8);
+UPDATE products SET sizes='["One size"]' WHERE id IN (7);
+UPDATE products SET sizes='["S","M","L"]' WHERE id IN (8);

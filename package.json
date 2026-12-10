@@ -1,0 +1,16 @@
+{
+  "name": "sovera-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sovéra online store — Cloudflare Pages + D1",
+  "license": "UNLICENSED",
+  "scripts": {
+    "db:local": "wrangler d1 execute sovera-db --local --file=db/schema.sql && wrangler d1 execute sovera-db --local --file=db/seed.sql",
+    "dev": "wrangler pages dev --port 8788",
+    "db:remote": "wrangler d1 execute sovera-db --remote --file=db/schema.sql && wrangler d1 execute sovera-db --remote --file=db/seed.sql",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.165.0"
+  }
+}

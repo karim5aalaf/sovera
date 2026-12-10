@@ -1,0 +1,8 @@
+name = "sovera"
+pages_build_output_dir = "public"
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sovera-db"
+database_id = "23b95642-c3c9-41a3-8644-53120373ec86"
