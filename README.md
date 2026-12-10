@@ -2,6 +2,8 @@
 
 A complete, bilingual (English / Arabic) online store with its own admin panel, built for an Egyptian womenswear brand. No Shopify and no monthly fee: it runs on Cloudflare's free plan, with the shop, the server and the database in one small project.
 
+**▶ Live store: [sovera-42i.pages.dev](https://sovera-42i.pages.dev)** (the admin panel is password-protected; see the screenshots below)
+
 ![Sovéra home page](docs/screenshots/home.png)
 
 ## What it does
